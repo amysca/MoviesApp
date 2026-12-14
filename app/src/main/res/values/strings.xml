@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">livrable2</string>
+    <!-- QUESTION 1 -->
+    <string name="question1">Dans quel film retrouve-t-on Leonardo DiCaprio et Kate Winslet ?</string>
+
+    <string name="Q1R1">Titanic</string>
+    <string name="Q1R2">Avatar</string>
+    <string name="Q1R3">Fast and Furious</string>
+    <string name="Q1R4">Jurassic Park</string>
+
+
+    <!-- QUESTION 2 -->
+    <string name="question2">Quel acteur interprète Iron Man dans les films Marvel ?</string>
+
+    <string name="Q2R1">Chris Evans</string>
+    <string name="Q2R2">Robert Downey Jr.</string>
+    <string name="Q2R3">Tom Holland</string>
+    <string name="Q2R4">Chris Hemsworth</string>
+
+
+    <!-- QUESTION 3 -->
+    <string name="question3">Quel est le nom du lion dans le film Le Roi Lion ?</string>
+
+    <string name="Q3R1">Timon</string>
+    <string name="Q3R2">Pumbaa</string>
+    <string name="Q3R3">Simba</string>
+    <string name="Q3R4">Scar</string>
+
+
+    <!-- QUESTION 4 -->
+    <string name="question4">Dans quelle saga retrouve-t-on le personnage Harry Potter ?</string>
+
+    <string name="Q4R1">Le Seigneur des anneaux</string>
+    <string name="Q4R2">Harry Potter</string>
+    <string name="Q4R3">Twilight</string>
+    <string name="Q4R4">Hunger Games</string>
+
+
+    <!-- QUESTION 5 -->
+    <string name="question5">Quelle actrice joue Wonder Woman dans les films récents ?</string>
+
+    <string name="Q5R1">Angelina Jolie</string>
+    <string name="Q5R2">Emma Watson</string>
+    <string name="Q5R3">Gal Gadot</string>
+    <string name="Q5R4">Jennifer Lawrence</string>
+
+
+</resources>
